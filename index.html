@@ -1,392 +1,49 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lince Ávila | Desarrollador Full Stack Jr., IA &amp; Cloud</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-[#080d1a] text-slate-100 font-sans antialiased selection:bg-sky-400 selection:text-slate-950">
-
-  <!-- Barra de Navegación -->
-  <header class="border-b border-slate-800/80 sticky top-0 bg-[#080d1a]/90 backdrop-blur-md z-50">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-      <a href="#" class="font-bold text-lg tracking-tight text-sky-400">
-        Lince<span class="text-slate-100">.Ávila</span>
-      </a>
-      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
-        <a href="#proyectos" class="hover:text-sky-400 transition">Proyectos</a>
-        <a href="#freelance" class="hover:text-sky-400 transition">JuniorDev Web</a>
-        <a href="#experiencia" class="hover:text-sky-400 transition">Experiencia</a>
-        <a href="#certificaciones" class="hover:text-sky-400 transition">Certificaciones</a>
-        <a href="#contacto" class="hover:text-sky-400 transition">Contacto</a>
-        <a href="./CV_Lince_Avila.pdf" download class="border border-sky-500/40 hover:border-sky-400 text-sky-400 text-xs px-3.5 py-2 rounded-lg font-medium transition">
-          Descargar CV
-        </a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- Hero -->
-  <section class="max-w-6xl mx-auto px-6 pt-12 pb-16">
-    <div class="grid lg:grid-cols-12 gap-10 items-center">
-
-      <!-- Texto principal -->
-      <div class="lg:col-span-7 space-y-6">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/25 text-sky-300 text-xs font-mono">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          ~/systems-engineering-student @ UTP Panamá
-        </div>
-
-        <h1 class="text-4xl sm:text-5xl font-extrabold leading-[1.12] tracking-tight">
-          Full-stack developer crafting solutions with <span class="text-sky-400">AI</span> and <span class="text-indigo-400">Cloud</span>.
-        </h1>
-
-        <p class="text-slate-300/90 text-base sm:text-lg leading-relaxed max-w-2xl">
-          Desarrollador Full Stack Junior e Ingeniero de Sistemas en formación en la Universidad Tecnológica de Panamá (UTP). Especializado en Python, integración de IA conversacional, chatbots analistas (Text-to-SQL), plataformas offline-first e infraestructura Cloud (AWS, Azure) con observabilidad en Dynatrace.
-        </p>
-
-        <div class="flex flex-wrap gap-3 pt-1">
-          <a href="#contacto" class="inline-flex items-center gap-2 bg-sky-400 hover:bg-sky-300 text-slate-950 font-semibold px-5 py-3 rounded-xl text-sm transition">
-            Contact me
-          </a>
-          <a href="./CV_Lince_Avila.pdf" download class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-sky-400/60 text-slate-100 font-semibold px-5 py-3 rounded-xl text-sm transition">
-            Download CV
-          </a>
-          <a href="https://www.linkedin.com/in/lince-%C3%A1vila/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-sky-400/60 text-slate-200 px-4 py-3 rounded-xl text-sm font-medium transition">
-            LinkedIn ↗
-          </a>
-          <a href="https://github.com/linceavila9-source" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-sky-400/60 text-slate-200 px-4 py-3 rounded-xl text-sm font-medium transition">
-            GitHub ↗
-          </a>
-        </div>
-      </div>
-
-      <!-- Tarjeta con foto -->
-      <div class="lg:col-span-5 flex justify-center">
-        <div class="relative w-full max-w-[340px]">
-          <div class="absolute -inset-1.5 bg-gradient-to-tr from-sky-500/30 via-indigo-500/20 to-emerald-400/20 rounded-3xl blur-xl"></div>
-
-          <div class="relative bg-slate-900/95 border border-slate-800 p-3.5 rounded-3xl shadow-2xl">
-            <div class="absolute top-6 right-6 z-10 bg-slate-950/90 border border-slate-700/80 text-slate-200 text-xs font-medium px-3 py-1 rounded-full backdrop-blur">
-              📍 Santiago, Veraguas
-            </div>
-
-            <div class="aspect-[3/4] w-full overflow-hidden rounded-2xl bg-slate-950 border border-slate-800/80">
-              <img
-                src="./foto.jpg"
-                alt="Lince Marcel Ávila Pérez"
-                class="w-full h-full object-cover object-top"
-                onerror="this.onerror=null; this.src='https://avatars.githubusercontent.com/u/161421004?v=4';"
-              />
-            </div>
-
-            <div class="absolute bottom-6 left-6 z-10 bg-sky-400 text-slate-950 text-xs font-bold px-3.5 py-1.5 rounded-xl shadow-lg">
-              Software &amp; AI · Danisa
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Métricas -->
-    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14 pt-8 border-t border-slate-800/80">
-      <div class="bg-slate-900/70 border border-slate-800 p-5 rounded-2xl">
-        <p class="text-2xl font-extrabold text-sky-400">1.er Lugar</p>
-        <p class="text-xs text-slate-400 mt-1">Innovación Hack4Edu UTP · Finalista Internacional</p>
-      </div>
-      <div class="bg-slate-900/70 border border-slate-800 p-5 rounded-2xl">
-        <p class="text-2xl font-extrabold text-indigo-400">Finalista</p>
-        <p class="text-xs text-slate-400 mt-1">Jornada de Iniciación Científica (JIC UTP 2026)</p>
-      </div>
-      <div class="bg-slate-900/70 border border-slate-800 p-5 rounded-2xl">
-        <p class="text-2xl font-extrabold text-emerald-400">14+</p>
-        <p class="text-xs text-slate-400 mt-1">Certificaciones en AWS, Azure, Docker &amp; Dynatrace</p>
-      </div>
-      <div class="bg-slate-900/70 border border-slate-800 p-5 rounded-2xl">
-        <p class="text-2xl font-extrabold text-amber-400">2.º Puesto</p>
-        <p class="text-xs text-slate-400 mt-1">Honor Académico IPTV · Beca de Excelencia UTP</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 01 / Proyectos -->
-  <section id="proyectos" class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-800/80">
-    <p class="text-sky-400 font-mono text-xs mb-2">01 / PROJECTS</p>
-    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-      <h2 class="text-2xl sm:text-3xl font-bold">Full-stack, AI &amp; collaborative projects</h2>
-      <div class="flex flex-wrap gap-2" id="filtros-proyectos">
-        <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-sky-400 text-slate-950">Todos</button>
-        <button data-filter="ia" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-slate-300 border border-slate-800 hover:border-sky-400/50">IA &amp; Datos</button>
-        <button data-filter="edtech" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-slate-300 border border-slate-800 hover:border-sky-400/50">EdTech &amp; Hackathons</button>
-      </div>
-    </div>
-
-    <div class="grid md:grid-cols-2 gap-6" id="lista-proyectos">
-
-      <!-- AI Data Analyst Assistant -->
-      <article data-category="ia" class="project-card bg-slate-900/70 border border-slate-800 hover:border-sky-400/40 p-6 rounded-2xl flex flex-col justify-between transition">
-        <div>
-          <div class="flex items-center justify-between gap-2 mb-3">
-            <span class="text-xs font-mono text-sky-400">TEXT-TO-SQL · STREAMLIT</span>
-            <span class="text-xs bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2.5 py-0.5 rounded-full">Demo Activa</span>
-          </div>
-          <h3 class="text-xl font-bold mb-2">AI Data Analyst Assistant</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-4">
-            Convierte preguntas en lenguaje natural a consultas SQL optimizadas y ejecuta cálculos sobre archivos CSV y SQLite en memoria sin alterar bases externas.
-          </p>
-          <div class="flex flex-wrap gap-1.5 mb-6 text-xs font-mono text-slate-300">
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Python</span>
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Pandas</span>
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">SQLite</span>
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Groq API</span>
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Streamlit</span>
-          </div>
-        </div>
-        <div class="flex flex-wrap gap-4 text-sm font-semibold pt-2 border-t border-slate-800/70">
-          <a href="https://lince-ai-data-analyst.streamlit.app" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">
-            Probar Demo en Vivo ↗
-          </a>
-          <a href="https://github.com/linceavila9-source/ai-data-analyst-assistant" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-sky-400 transition">
-            Ver Código en GitHub →
-          </a>
-        </div>
-      </article>
-
-      <!-- Generic Chat-Bot -->
-      <article data-category="ia" class="project-card bg-slate-900/70 border border-slate-800 hover:border-sky-400/40 p-6 rounded-2xl flex flex-col justify-between transition">
-        <div>
-          <div class="flex items-center justify-between gap-2 mb-3">
-            <span class="text-xs font-mono text-emerald-400">OPEN SOURCE · COLABORACIÓN</span>
-            <span class="text-xs bg-sky-500/10 text-sky-300 border border-sky-500/20 px-2.5 py-0.5 rounded-full">Pull Request</span>
-          </div>
-          <h3 class="text-xl font-bold mb-2">Generic Chat-Bot (Soporte Multimodal)</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-4">
-            Chatbot conectado a la API de Gemini en Streamlit. Contribución mediante Pull Request para adjuntar y analizar imágenes y documentos PDF.
-          </p>
-          <div class="flex flex-wrap gap-1.5 mb-6 text-xs font-mono text-slate-300">
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Python</span>
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Gemini API</span>
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Streamlit</span>
-          </div>
-        </div>
-        <div class="flex flex-wrap gap-4 text-sm font-semibold pt-2 border-t border-slate-800/70">
-          <a href="https://github.com/101Delgado/generic-chat-bot" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">
-            Ver Repositorio (101Delgado) →
-          </a>
-        </div>
-      </article>
-
-      <!-- AulaSink -->
-      <article data-category="edtech" class="project-card bg-slate-900/70 border border-slate-800 hover:border-amber-400/40 p-6 rounded-2xl flex flex-col justify-between transition">
-        <div>
-          <div class="flex items-center justify-between gap-2 mb-3">
-            <span class="text-xs font-mono text-amber-400">OFFLINE-FIRST · PWA</span>
-            <span class="text-xs bg-amber-500/10 text-amber-300 border border-amber-500/20 px-2.5 py-0.5 rounded-full">Finalista Hack4Edu</span>
-          </div>
-          <h3 class="text-xl font-bold mb-2">AulaSink — Continuidad Educativa</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-4">
-            Plataforma web offline-first para zonas rurales o sin conexión. Permite avanzar en cursos y tareas localmente y sincroniza automáticamente al recuperar señal. 1.er lugar local en UTP Veraguas y finalista internacional entre 32 equipos de 9 países.
-          </p>
-          <div class="flex flex-wrap gap-1.5 mb-6 text-xs font-mono text-slate-300">
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">PWA</span>
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">JavaScript</span>
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Sync Offline</span>
-          </div>
-        </div>
-        <div class="text-xs font-mono text-slate-400 pt-2 border-t border-slate-800/70">
-          Equipo CyberEdu · UTP Sede Veraguas
-        </div>
-      </article>
-
-      <!-- CLASSYNC -->
-      <article data-category="ia edtech" class="project-card bg-slate-900/70 border border-slate-800 hover:border-indigo-400/40 p-6 rounded-2xl flex flex-col justify-between transition">
-        <div>
-          <div class="flex items-center justify-between gap-2 mb-3">
-            <span class="text-xs font-mono text-indigo-400">TUTORÍA IA · JIC UTP 2026</span>
-            <span class="text-xs bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 px-2.5 py-0.5 rounded-full">Finalista JIC</span>
-          </div>
-          <h3 class="text-xl font-bold mb-2">CLASSYNC — Tutoría Académica con IA</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-4">
-            Plataforma de tutoría adaptativa para estudiantes de ingeniería con delimitación de dominio mediante Prompt Engineering y perfil cognitivo para programación y matemáticas.
-          </p>
-          <div class="flex flex-wrap gap-1.5 mb-6 text-xs font-mono text-slate-300">
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">LLM APIs</span>
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Prompt Engineering</span>
-            <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Web App</span>
-          </div>
-        </div>
-        <div class="text-xs font-mono text-slate-400 pt-2 border-t border-slate-800/70">
-          Jornada de Iniciación Científica · UTP
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- 02 / JuniorDev Web -->
-  <section id="freelance" class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-800/80">
-    <p class="text-emerald-400 font-mono text-xs mb-2">02 / FREELANCE &amp; CLIENT WORK</p>
-    <h2 class="text-2xl sm:text-3xl font-bold mb-6">JuniorDev Web — Soluciones Digitales</h2>
-
-    <div class="bg-slate-900/70 border border-slate-800 p-6 sm:p-8 rounded-2xl flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
-      <div class="space-y-3 max-w-2xl">
-        <h3 class="text-xl font-bold">Menús Digitales Interactivos y Páginas Web para Restaurantes</h3>
-        <p class="text-slate-400 text-sm leading-relaxed">
-          Diseño y desarrollo de cartas digitales con QR, gestión de múltiples sucursales, actualización de precios en tiempo real y pedidos directos a WhatsApp sin comisiones de terceros.
-        </p>
-        <div class="flex flex-wrap gap-1.5 text-xs font-mono text-slate-300 pt-1">
-          <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">HTML5 / CSS3</span>
-          <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">JavaScript</span>
-          <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">WhatsApp Orders</span>
-          <span class="bg-slate-800/90 px-2.5 py-1 rounded-md">Cloudflare</span>
-        </div>
-      </div>
-      <a href="https://www.instagram.com/juniordev_web/" target="_blank" rel="noopener noreferrer" class="bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-semibold px-5 py-3 rounded-xl text-sm transition shrink-0">
-        Ver @juniordev_web ↗
-      </a>
-    </div>
-  </section>
-
-  <!-- 03 / Experiencia y Educación -->
-  <section id="experiencia" class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-800/80">
-    <p class="text-sky-400 font-mono text-xs mb-2">03 / EXPERIENCE &amp; EDUCATION</p>
-    <h2 class="text-2xl sm:text-3xl font-bold mb-8">Trayectoria Profesional y Académica</h2>
-
-    <div class="grid md:grid-cols-2 gap-6">
-      <div class="space-y-4">
-        <div class="bg-slate-900/70 border border-slate-800 p-6 rounded-2xl">
-          <p class="text-xs font-mono text-sky-400">Ago 2026 – Actualidad · Remoto (Santiago, Veraguas)</p>
-          <h3 class="text-lg font-bold mt-1">Desarrollador de Software e Integración de IA Junior</h3>
-          <p class="text-sm text-slate-400 mt-0.5">Danisa</p>
-          <p class="text-sm text-slate-300/90 mt-3 leading-relaxed">
-            Desarrollo y mantenimiento de sistemas corporativos, integración de IA conversacional y chatbots analistas, diseño de interfaces, gestión de datos y soporte técnico.
-          </p>
-        </div>
-
-        <div class="bg-slate-900/70 border border-slate-800 p-6 rounded-2xl">
-          <p class="text-xs font-mono text-indigo-400">Abr 2024 – Jun 2024 · 120 horas</p>
-          <h3 class="text-lg font-bold mt-1">Mentor Técnico y Apoyo Logístico</h3>
-          <p class="text-sm text-slate-400 mt-0.5">World Energy Council Panamá / UTP</p>
-          <p class="text-sm text-slate-300/90 mt-3 leading-relaxed">
-            Logística operativa en el Campamento Tecnológico STEM y tutoría práctica en programación, lógica y matemáticas.
-          </p>
-        </div>
-
-        <div class="bg-slate-900/70 border border-slate-800 p-6 rounded-2xl">
-          <p class="text-xs font-mono text-slate-400">Ene 2022 – Presente · Oct 2022 – Ene 2023</p>
-          <h3 class="text-lg font-bold mt-1">Operaciones, Ventas y Mecánica de Precisión</h3>
-          <p class="text-sm text-slate-400 mt-0.5">Sector Agropecuario (Independiente) · RECTIMOTOR</p>
-          <p class="text-sm text-slate-300/90 mt-3 leading-relaxed">
-            Control de inventarios, distribución y atención al cliente, sumado a diagnóstico y trabajo técnico de precisión en motores.
-          </p>
-        </div>
-      </div>
-
-      <div class="space-y-4">
-        <div class="bg-slate-900/70 border border-slate-800 p-6 rounded-2xl">
-          <p class="text-xs font-mono text-emerald-400">2023 – En curso</p>
-          <h3 class="text-lg font-bold mt-1">Licenciatura en Ingeniería de Sistemas y Computación</h3>
-          <p class="text-sm text-slate-400 mt-0.5">Universidad Tecnológica de Panamá (UTP)</p>
-        </div>
-
-        <div class="bg-slate-900/70 border border-slate-800 p-6 rounded-2xl">
-          <p class="text-xs font-mono text-amber-400">2020 – 2022 · Segundo Puesto de Honor</p>
-          <h3 class="text-lg font-bold mt-1">Bachiller Industrial en Autotrónica</h3>
-          <p class="text-sm text-slate-400 mt-0.5">Instituto Profesional y Técnico de Veraguas (IPTV) · Beca de Excelencia UTP</p>
-        </div>
-
-        <div class="bg-slate-900/70 border border-slate-800 p-6 rounded-2xl">
-          <p class="text-xs font-mono text-sky-400 mb-2">STACK TÉCNICO</p>
-          <p class="text-sm text-slate-300/90 leading-relaxed">
-            Python, Pandas, Java, C++, JavaScript, HTML/CSS, SQL, MySQL, SQLite, MongoDB, Streamlit, Docker, AWS, Azure, Dynatrace, Power BI, Git/GitHub.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 04 / Certificaciones -->
-  <section id="certificaciones" class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-800/80">
-    <p class="text-sky-400 font-mono text-xs mb-2">04 / CERTIFICATIONS &amp; ACHIEVEMENTS</p>
-    <h2 class="text-2xl sm:text-3xl font-bold mb-8">Certificaciones, Hackathons y Eventos</h2>
-
-    <div class="grid md:grid-cols-2 gap-6">
-      <div class="bg-slate-900/70 border border-slate-800 p-6 rounded-2xl">
-        <h3 class="font-bold text-sky-400 mb-3">Cloud, DevOps &amp; Observabilidad</h3>
-        <ul class="space-y-2.5 text-sm text-slate-300">
-          <li>• Bootcamp AWS AI Practitioner — Código Facilito (2026)</li>
-          <li>• Desarrollo de Aplicaciones y Agentes con Azure AI — Código Facilito (2026)</li>
-          <li>• Curso Profesional de Docker — Código Facilito (2026)</li>
-          <li>• AWS Educate: Cloud Computing 101 &amp; Generative AI — AWS (2026)</li>
-          <li>• Dynatrace Essentials — Dynatrace (2026)</li>
-          <li>• 7.ª Hackathon Copa Airlines (Neural Nexus) — Azure, DevOps &amp; Dynatrace (2026)</li>
-        </ul>
-      </div>
-
-      <div class="bg-slate-900/70 border border-slate-800 p-6 rounded-2xl">
-        <h3 class="font-bold text-indigo-400 mb-3">IA, Seguridad &amp; Investigación</h3>
-        <ul class="space-y-2.5 text-sm text-slate-300">
-          <li>• 1.er Lugar Innovación UTP Veraguas &amp; Finalista Internacional Hack4Edu (CyberEdu)</li>
-          <li>• Finalista — Jornada de Iniciación Científica (JIC UTP 2026)</li>
-          <li>• Inmersión Agentes de IA &amp; Semana de Python en la Práctica — Daxus Latam (2026)</li>
-          <li>• Hacking Ético: de 0 a Hackear Aplicaciones — BIG school (2026)</li>
-          <li>• Jornada HACK4EDU UTP Veraguas (2025) &amp; COICIT 2025 — UTP</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contacto -->
-  <footer id="contacto" class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-800/80 text-center">
-    <h2 class="text-2xl sm:text-3xl font-bold mb-3">Construyamos algo juntos</h2>
-    <p class="text-slate-400 max-w-xl mx-auto mb-8 text-sm leading-relaxed">
-      Disponible para oportunidades Junior, pasantías y proyectos de desarrollo Full Stack, integración de IA o Cloud.
-    </p>
-    <div class="flex flex-wrap justify-center gap-3 mb-8 text-sm font-semibold">
-      <a href="mailto:linceavila9@gmail.com" class="bg-sky-400 hover:bg-sky-300 text-slate-950 px-6 py-3 rounded-xl transition">
-        linceavila9@gmail.com
-      </a>
-      <a href="tel:+50764163179" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-sky-400 px-5 py-3 rounded-xl transition">
-        +507 6416-3179
-      </a>
-      <a href="https://www.linkedin.com/in/lince-%C3%A1vila/" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-sky-400 px-5 py-3 rounded-xl transition">
-        LinkedIn
-      </a>
-      <a href="https://github.com/linceavila9-source" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-sky-400 px-5 py-3 rounded-xl transition">
-        GitHub
-      </a>
-    </div>
-    <p class="text-xs text-slate-500">
-      Santiago, Veraguas, Panamá · © 2026 Lince Marcel Ávila Pérez
-    </p>
-  </footer>
-
-  <script>
-    const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.project-card');
-
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const filter = btn.dataset.filter;
-
-        buttons.forEach((b) => {
-          b.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-slate-300 border border-slate-800 hover:border-sky-400/50';
-        });
-        btn.className = 'filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-sky-400 text-slate-950';
-
-        cards.forEach((card) => {
-          const categories = card.dataset.category.split(' ');
-          if (filter === 'all' || categories.includes(filter)) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
-      });
-    });
-  </script>
-</body>
-</html>
-
-
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lince Ávila | Desarrollador Full Stack Jr., IA y Cloud</title>
+<meta name="description" content="Portafolio de Lince Ávila: Python, integración de IA y Cloud. Santiago de Veraguas, Panamá.">
+<link rel="icon" href="./img/juniordev-logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{color-scheme:dark;--bg:#0b1424;--panel:#111e33;--line:#243654;--ink:#e8eef8;--mute:#9fb0c9;--acc:#5cc8ff}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}body{background:var(--bg);color:var(--ink);font:16px/1.65 'IBM Plex Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.2}h1{font-size:clamp(2.1rem,5.5vw,3.6rem)}h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:28px}a{color:var(--acc)}img{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}section{padding:72px 0;border-top:1px solid var(--line)}p,li{color:var(--mute)}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding-block:12px}nav a{text-decoration:none;color:var(--ink);font-size:.93rem}nav .logo{margin-right:auto;font-weight:700}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center;padding-block:64px}.hero p{margin:20px 0;max-width:60ch}.hero>img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:20px;border:1px solid var(--line)}
+.row,.tags{display:flex;flex-wrap:wrap;gap:10px}.btn{display:inline-block;padding:10px 18px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none;font:600 .92rem inherit;cursor:pointer}.btn:hover{border-color:var(--acc)}.btn.main,.btn[aria-pressed=true]{background:var(--acc);color:#04111f;border-color:var(--acc)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:56px}.facts p{border-left:3px solid var(--acc);padding-left:14px}.facts b{display:block;color:var(--ink);font-size:1.3rem}
+.proj{display:grid;grid-template-columns:1fr 1.15fr;gap:36px;padding:36px 0;border-top:1px solid var(--line);align-items:start}.proj[hidden]{display:none}h3{font-size:1.25rem;display:flex;align-items:center;gap:10px}.ico{width:32px}.state{color:var(--acc);margin:4px 0 12px}
+.tags{list-style:none;padding:0;margin:16px 0}.tags li{font-size:.8rem;border:1px solid var(--line);border-radius:6px;padding:2px 9px}
+.media{display:grid;gap:12px}.two{grid-template-columns:1fr 1fr}.shot{position:relative;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel);cursor:zoom-in}.shot img{width:100%;height:300px;object-fit:cover;object-position:top}.shot span{position:absolute;right:8px;bottom:8px;background:#04111fe6;color:#fff;font-size:.75rem;padding:3px 9px;border-radius:6px}
+.junior{display:grid;grid-template-columns:1.4fr 1fr;gap:36px}.junior .logo{width:110px;border-radius:14px;margin-bottom:20px}.junior .shot img{height:520px;object-position:center 70%}
+.time{list-style:none;padding:0}.time>li{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}.time b{font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}.grid>div{background:var(--panel);border-radius:14px;padding:22px}.grid ul{padding-left:18px;margin-top:10px}
+footer{padding:72px 0;border-top:1px solid var(--line)}
+dialog{margin:auto;max-width:94vw;max-height:94vh;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--ink)}dialog::backdrop{background:#000c}dialog img{max-height:78vh;margin:10px auto}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media(max-width:800px){.hero,.proj,.junior,.facts,.time>li{grid-template-columns:1fr}.two{grid-template-columns:1fr}nav .logo{width:100%}.hero>img{max-width:340px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style></head><body>
+<header><nav class="wrap"><a class="logo" href="#inicio">Lince Ávila</a><a href="#proyectos">Proyectos</a><a href="#juniordev">JuniorDev Web</a><a href="#trayectoria">Trayectoria</a><a href="#certificaciones">Certificaciones</a><a href="#habilidades">Habilidades</a><a href="#contacto">Contacto</a></nav></header>
+<main class="wrap" id="inicio">
+<div class="hero"><div><h1>Desarrollador Full Stack Jr. e integración de IA</h1>
+<p>Soy Lince Marcel Ávila Pérez, estudiante de Ingeniería de Sistemas en la UTP, en Santiago de Veraguas. Trabajo con Python, IA conversacional e infraestructura Cloud (AWS, Azure) con observabilidad en Dynatrace.</p>
+<div class="row"><a class="btn main" href="#contacto">Contactarme</a><a class="btn" href="./CV_Lince_Avila.pdf" download>Descargar CV</a><a class="btn" href="https://www.linkedin.com/in/lince-%C3%A1vila/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/linceavila9-source" target="_blank" rel="noopener">GitHub</a></div></div>
+<img src="./foto.jpg" alt="Lince Ávila" onerror="this.onerror=null;this.src='https://avatars.githubusercontent.com/u/161421004?v=4'"></div>
+<div class="facts"><p><b>Hack4Edu 2026</b>1.er lugar local y finalista internacional</p><p><b>JIC UTP 2026</b>Finalista con CLASSYNC</p><p><b>Danisa</b>Desarrollo de software e IA desde agosto de 2026</p></div>
+<section id="proyectos"><h2>Proyectos de IA, datos y equipo</h2><div class="row"><button class="btn" data-f="all" aria-pressed="true">Todos</button><button class="btn" data-f="ia" aria-pressed="false">IA y datos</button><button class="btn" data-f="edu" aria-pressed="false">Educación y hackathons</button></div><br><article class="proj" data-cat="ia"><div><h3>AI Data Analyst Assistant</h3><p class="state">Text-to-SQL en Streamlit</p><p>Preguntas en lenguaje natural sobre archivos CSV que se convierten en consultas SQL sobre SQLite en memoria. La app muestra el resultado y la consulta generada.</p><ul class="tags"><li>Python</li><li>Pandas</li><li>SQLite</li><li>Groq API</li><li>Streamlit</li></ul><div class="row"><a class="btn main" href="https://lince-ai-data-analyst.streamlit.app" target="_blank" rel="noopener">Probar demo</a><a class="btn" href="https://github.com/linceavila9-source/ai-data-analyst-assistant" target="_blank" rel="noopener">Ver código</a></div></div><div class="media two"><button class="shot" data-alt="Total de ventas por ciudad y la consulta SQL generada" aria-label="Ampliar: Total de ventas por ciudad y la consulta SQL generada"><img src="./img/ai-data-analyst.jpg" alt="Total de ventas por ciudad y la consulta SQL generada" loading="lazy"><span>Ampliar captura</span></button><button class="shot" data-alt="Pantalla inicial: carga de CSV y datos de ejemplo" aria-label="Ampliar: Pantalla inicial: carga de CSV y datos de ejemplo"><img src="./img/ai-data-analyst-inicio.jpg" alt="Pantalla inicial: carga de CSV y datos de ejemplo" loading="lazy"><span>Ampliar captura</span></button></div></article><article class="proj" data-cat="ia"><div><h3>Generic Chat-Bot multimodal</h3><p class="state">Pull Request #1 integrado</p><p>Mi aporte a un chatbot con la API de Gemini: adjuntar imágenes PNG o JPG y PDF de hasta 10 MB, analizarlos junto al mensaje y ver las imágenes en el historial.</p><ul class="tags"><li>Python</li><li>Gemini API</li><li>Streamlit</li></ul><div class="row"><a class="btn" href="https://github.com/101Delgado/generic-chat-bot" target="_blank" rel="noopener">Ver repositorio</a><a class="btn" href="https://github.com/101Delgado/generic-chat-bot/pull/1" target="_blank" rel="noopener">Ver PR #1 integrado</a></div></div><div class="media"><button class="shot" data-alt="Pull Request integrado con soporte de imágenes y PDF" aria-label="Ampliar: Pull Request integrado con soporte de imágenes y PDF"><img src="./img/generic-chatbot-pr.png" alt="Pull Request integrado con soporte de imágenes y PDF" loading="lazy"><span>Ampliar captura</span></button></div></article><article class="proj" data-cat="ia edu"><div><h3><img class="ico" src="./img/aulasink-icon.png" alt="">AulaSink</h3><p class="state">1.er lugar local y finalista internacional, Hack4Edu 2026</p><p>Plataforma offline-first para zonas rurales o sin conexión: cursos y tareas se guardan en el dispositivo y se sincronizan al volver la señal. Finalista entre 32 equipos de 9 países, con el equipo CyberEdu.</p><ul class="tags"><li>PWA</li><li>JavaScript</li><li>Sincronización offline</li></ul><div class="row"></div></div><div class="media"><button class="shot" data-alt="Panel del estudiante en AulaSink" aria-label="Ampliar: Panel del estudiante en AulaSink"><img src="./img/aulasink-ui.png" alt="Panel del estudiante en AulaSink" loading="lazy"><span>Ampliar captura</span></button></div></article><article class="proj" data-cat="ia edu"><div><h3>CLASSYNC</h3><p class="state">Finalista JIC UTP 2026</p><p>Tutoría académica con IA para programación, algoritmos y matemáticas, con dominio delimitado mediante prompt engineering y un perfil cognitivo de cada estudiante.</p><ul class="tags"><li>LLM APIs</li><li>Prompt engineering</li><li>Web app</li></ul><div class="row"></div></div><div class="media two"><button class="shot" data-alt="Sesión de tutoría en CLASSYNC" aria-label="Ampliar: Sesión de tutoría en CLASSYNC"><img src="./img/classync-tutor.jpg" alt="Sesión de tutoría en CLASSYNC" loading="lazy"><span>Ampliar captura</span></button><button class="shot" data-alt="Perfil cognitivo del estudiante" aria-label="Ampliar: Perfil cognitivo del estudiante"><img src="./img/classync-perfil.jpg" alt="Perfil cognitivo del estudiante" loading="lazy"><span>Ampliar captura</span></button></div></article></section>
+<section id="juniordev"><h2>JuniorDev Web: trabajo para clientes</h2><div class="junior"><div><img class="logo" src="./img/juniordev-logo.jpg" alt="Logo de JuniorDev"><h3>Menús digitales y páginas web para restaurantes</h3>
+<p>Cartas digitales con QR, varias sucursales, actualización de precios y pedidos directos a WhatsApp sin comisiones de terceros.</p><ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>WhatsApp</li><li>Cloudflare</li></ul><a class="btn main" href="https://www.instagram.com/juniordev_web/" target="_blank" rel="noopener">Ver @juniordev_web en Instagram</a></div><button class="shot" data-alt="Menú digital en un móvil, con el código al fondo" aria-label="Ampliar: Menú digital en un móvil, con el código al fondo"><img src="./img/juniordev-menu.jpg" alt="Menú digital en un móvil, con el código al fondo" loading="lazy"><span>Ampliar captura</span></button></div></section>
+<section id="trayectoria"><h2>Experiencia y educación</h2><ol class="time"><li><small>Ago 2026 – actualidad</small><div><h3>Desarrollador de Software e Integración de IA Junior</h3><b>Danisa, Santiago de Veraguas</b><p>Sistemas con IA conversacional y chatbots analistas integrados a plataformas corporativas, diseño de interfaces, gestión de datos y soporte técnico.</p></div></li><li><small>Abr – jun 2024</small><div><h3>Mentor Técnico y Apoyo Logístico</h3><b>World Energy Council Panamá</b><p>Logística del Campamento Tecnológico STEM y tutoría práctica de programación y matemáticas (120 horas).</p></div></li><li><small>2022 – actualidad</small><div><h3>Operaciones, ventas y mecánica de precisión</h3><b>Sector agropecuario independiente y RECTIMOTOR</b><p>Inventarios, distribución, atención al cliente y diagnóstico de motores.</p></div></li><li><small>2023 – en curso</small><div><h3>Licenciatura en Ingeniería de Sistemas y Computación</h3><b>Universidad Tecnológica de Panamá</b><p></p></div></li><li><small>2020 – 2022</small><div><h3>Bachiller Industrial en Autotrónica</h3><b>Instituto Profesional y Técnico de Veraguas</b><p>Segundo puesto de honor y Beca de Excelencia UTP.</p></div></li></ol></section>
+<section id="certificaciones"><h2>Certificaciones y eventos</h2><div class="grid"><div><h3>Cloud y DevOps</h3><ul><li>Curso Profesional de Docker, Código Facilito (nov 2026)</li><li>Bootcamp AWS AI Practitioner, Código Facilito (nov 2026)</li><li>Desarrollo de Apps y Agentes con Azure AI, Código Facilito (nov 2026)</li><li>AWS Educate: Cloud Computing 101 e IA Generativa (oct 2026)</li><li>Dynatrace Essentials (oct 2026)</li></ul></div><div><h3>IA, seguridad y eventos</h3><ul><li>Agentes de IA y Hacking Ético (oct 2026)</li><li>7.ª Hackathon Copa Airlines: DevOps, Azure, Dynatrace y observabilidad (oct 2026)</li><li>Congreso Internacional de Ciencia, Innovación y Tecnología, COICIT 2025 (UTP)</li></ul></div></div></section>
+<section id="habilidades"><h2>Habilidades</h2><div class="grid"><div><h3>Lenguajes</h3><ul><li>Python, Java, C++, JavaScript, HTML/CSS, SQL</li></ul></div><div><h3>Datos e IA</h3><ul><li>Pandas, MySQL, SQLite, MongoDB, Streamlit, Power BI, IA generativa</li></ul></div><div><h3>Cloud y herramientas</h3><ul><li>AWS, Azure, Docker, Dynatrace, Git/GitHub</li></ul></div><div><h3>Personales e idiomas</h3><ul><li>Trabajo en equipo, liderazgo, resolución de problemas</li><li>Español nativo, inglés intermedio</li></ul></div></div></section>
+</main>
+<footer id="contacto"><div class="wrap"><h2>Construyamos algo juntos</h2><p>Disponible para oportunidades junior, pasantías y proyectos Full Stack, de IA o Cloud.</p><br>
+<div class="row"><a class="btn main" href="mailto:linceavila9@gmail.com">linceavila9@gmail.com</a><a class="btn" href="tel:+50764163179">+507 6416-3179</a><a class="btn" href="https://www.linkedin.com/in/lince-%C3%A1vila/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/linceavila9-source" target="_blank" rel="noopener">GitHub</a><a class="btn" href="./CV_Lince_Avila.pdf" download>Descargar CV</a></div><br><p>Santiago, Veraguas, Panamá. © 2026 Lince Ávila</p></div></footer>
+<dialog aria-label="Captura ampliada"><button class="btn" autofocus>Cerrar</button><img alt=""><p></p></dialog>
+<script>
+const d=document.querySelector('dialog');
+document.querySelectorAll('.shot').forEach(b=>b.onclick=()=>{const i=d.querySelector('img');i.src=b.querySelector('img').src;i.alt=b.dataset.alt;d.querySelector('p').textContent=b.dataset.alt;d.showModal()});
+d.onclick=e=>{if(e.target===d||e.target.tagName==='BUTTON')d.close()};
+const F=document.querySelectorAll('[data-f]');
+F.forEach(b=>b.onclick=()=>{F.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.proj').forEach(p=>p.hidden=b.dataset.f!=='all'&&!p.dataset.cat.split(' ').includes(b.dataset.f))});
+</script></body></html>
